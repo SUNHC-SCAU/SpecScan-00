@@ -1,0 +1,15 @@
+Copyright (c) 2026 Sun Haochen and Yin Jiawei
+
+All rights reserved.
+
+This repository is published for evaluation and collaboration. No permission
+is granted to copy, modify, redistribute or use the original code, CAD,
+figures or documentation for commercial purposes without written permission
+from the authors.
+
+Third-party data and dependencies remain under their own licences:
+- TIP3D V2 images in data/tip3d/ are CC BY 4.0 (DOI 10.5281/zenodo.22771386).
+- YCB data and code are not bundled and remain under their own licences.
+- OpenCV, NumPy, SciPy, CadQuery, Matplotlib, Pillow, ArduinoJson and
+  AccelStepper retain their own licences.
+

@@ -1,0 +1,27 @@
+category,item,qty,spec_or_example,purpose,est_unit_rmb,est_total_rmb,notes
+vision,USB UVC colour camera,2,1080p / 6 mm M12 lens / manual exposure,stereo image pair,350,700,verify UVC and manual exposure; global shutter preferred but stop-and-capture makes rolling shutter usable
+control,ESP32-S3-DevKitC-1,1,ESP32-S3 dev board,turntable controller,60,60,USB serial; not safety-rated
+control,TMC2209 stepper driver,2,>=1.2 A RMS,stepper current control,25,50,one spare; set current limit before connecting motor
+control,NEMA17 stepper,1,42x42x40 mm / 1.8 deg,turntable drive,75,75,verify torque and backlash
+control,608ZZ bearing,2,8x22x7 mm,turntable shaft support,8,16,press fit or retaining compound
+control,8 mm shaft,1,length >=120 mm / ground steel,turntable shaft,20,20,measure runout
+control,5-8 mm flexible coupling,1,aluminium,5 mm motor shaft to 8 mm turntable shaft,35,35,check runout after assembly
+control,home microswitch,1,NO/NC lever,0 degree reference,10,10,verify polarity and repeatability
+control,e-stop switch,1,NC mushroom,hardware motor stop,25,25,wire in motor rail; not firmware-only
+power,12 V 5 A DC PSU,1,60 W,fused base power,80,80,use a fused inlet
+power,5 V 3 A buck converter,1,>=15 W,ESP32 / future sensor power,30,30,do not back-feed USB
+power,fuse holder and fuse,1,3 A,12 V protection,10,10,size after current measurements
+power,12 V LED bars,2,~5 W each,sample illumination,30,60,disable camera auto-exposure
+power,logic-level MOSFET module,1,PWM input,LED dimming,15,15,shared ground
+power,wiring and connectors,1,18-22 AWG / JST / ferrules,power and signal wiring,80,80,strain relief
+power,USB hub,1,powered USB hub,cameras and ESP32,60,60,check total USB current
+mechanical,aluminium base plate,1,220x460x8 mm,base and turntable support,250,250,6 mm plate is acceptable if stiffened
+mechanical,3D printed parts (PETG),1,~500 g,post / arm / camera bar / mounts / hub / nest,120,120,PETG or PLA; verify print fit
+mechanical,turntable plate,1,160 mm diameter x 6 mm,turntable and marker board,80,80,aluminium or acrylic; verify flatness
+mechanical,fasteners,1,M2.5-M5 assorted,assembly,80,80,include spare screws
+calibration,checkerboard A3 print and rigid board,1,9x6 squares x 30 mm,stereo and intrinsic calibration,60,60,print at 100%; verify a square with calipers
+calibration,ArUco marker sheet,1,four 30 mm markers,scale and registration,20,20,print at 100%; keep quiet zone
+misc,feet / cable ties / strain relief,1,assorted,desktop use,50,50,includes anti-slip feet
+misc,contingency,1,~8%,unknown shipping and small parts,150,150,not a quote
+optional,host laptop,1,existing laptop,image capture and processing,0,0,not included; host must run Python/OpenCV
+optional,Raspberry Pi 4 8GB,1,optional standalone host,standalone capture,600,600,not included in total; verify thermal and USB bandwidth

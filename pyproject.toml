@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "specscan"
+version = "0.1.0"
+description = "Low-cost 3D digitization and dimensional measurement for small rigid parts"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "opencv-contrib-python-headless",
+    "matplotlib",
+    "pillow",
+]
+
+[tool.setuptools]
+package-dir = {"" = "software"}
+
+[tool.setuptools.packages.find]
+where = ["software"]
+
+[tool.pytest.ini_options]
+pythonpath = ["software"]
+testpaths = ["software/tests"]
+
